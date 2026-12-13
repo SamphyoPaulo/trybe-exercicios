@@ -1,7 +1,20 @@
-# Trybe
+# Exercícios da Trybe
 
-Este repositório contém todas as atividades de aprendizagem desenvolvidas por _[Samphyo Paiva Paulo](https://www.linkedin.com/in/samphyo-paiva-paulo-0932a5120)_ enquanto estudava na Turma 31 da [Trybe](https://www.betrybe.com/) 🚀
+Repositório com exercícios e atividades desenvolvidos durante minha formação em Desenvolvimento Web na Trybe.
 
-_"A Trybe é uma escola do futuro para qualquer pessoa que queira melhorar de vida e construir uma carreira de sucesso em tecnologia, onde a pessoa só paga quando conseguir um bom trabalho."_
+## Conteúdo
+- `01-fundamentos` — fundamentos do desenvolvimento web
+- `02-front-end` — estudos de front-end
+- `03-back-end` — estudos de back-end
+- `04-ciencia-da-computacao` — estudos de ciência da computação
 
-O programa conta com mais de 1.500 horas de aulas presenciais e online, aborda introdução ao desenvolvimento de software, front-end, back-end, ciência da computação, engenharia de software, metodologias ágeis e habilidades comportamentais.
+## Tecnologias
+- HTML
+- CSS
+- JavaScript
+
+## Sobre mim
+Sou Samphyo Paiva, profissional em início de carreira em tecnologia, buscando oportunidade júnior remota em Suporte de TI, Help Desk ou Service Desk.
+
+- LinkedIn: https://www.linkedin.com/in/samphyo-paiva-0932a5120
+- GitHub: https://github.com/SamphyoPaulo
